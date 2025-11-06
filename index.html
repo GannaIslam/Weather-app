@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+
+    <!-- Font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap link -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Styles link -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="site-body">
+        <!-- Navbar -->
+        <div class="site-navbar">
+            <nav class="navbar navbar-expand-lg d-flex">
+                <div class="container d-flex justify-content-between">
+                    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                        <div class="img-wrapper">
+                            <img src="./imgs/logo@2x.png" alt="weather app logo">
+                        </div>
+                        <div class="text-wrapper d-flex flex-column justify-content-center text-white">
+                            <h1 class="site-heading">Weather</h1>
+                            <p class="site-p">tagline goes here</p>
+                        </div>
+                    </a>
+                    <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                       <span class="navbar-toggler-icon"></span>
+                    </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 mx-2">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Live cameras</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Photos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                </div>
+                </div>
+            </nav>
+        </div>
+        <!-- Background banner -->
+        <div class="site-banner ">
+            <!-- Main site -->
+            <div class="site-wethear">
+                <div class="container pb-5">
+                    <div class="input-group mb-3">
+                        <input type="text" class="find-input form-control rounded-5" placeholder="Find your location..." aria-label="Find your location..." aria-describedby="button-addon2">
+                        <button class="find-btn btn rounded-pill" type="button" id="button-addon2">Find</button>
+                    </div>
+                    <div class="cards-container row">
+                        <div class="first-card today col-sm-10 col-md-10 col-lg-4">
+                        </div>
+                        <div class="secound-card sub-card col-sm-10 col-md-10 col-lg-4">
+                        </div>
+                        <div class="third-card sub-card col-sm-10 col-md-10 col-lg-4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <!-- Footer -->
+        <div class="site-footer">
+            <div class="container">
+                <div class="row gap-3">
+                    <div class="col-lg-8">
+                        <div class="input-group mb-3">
+                            <input type="text" class="subscribe-input form-control rounded-5" placeholder="Enter your email to subscribe..." aria-label="Enter your email to subscribe..." aria-describedby="button-addon2">
+                            <button class="subscribe-btn btn rounded-pill" type="button" id="button-addon2">subscribe</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-social-icons d-flex gap-1 justify-content-center justify-content-md-start justify-content-sm-start">
+                            <div class="icon-wrapper">
+                                <i class="fa-brands fa-facebook-f fa-lg"></i>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fa-brands fa-twitter fa-lg"></i>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fa-brands fa-google fa-lg"></i>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fa-brands fa-pinterest-p fa-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="footer-p">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+                </div>
+            </div>
+        </div>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
